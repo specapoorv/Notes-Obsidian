@@ -32,19 +32,9 @@
               "icon": "lucide-file",
               "title": "Basics"
             }
-          },
-          {
-            "id": "970921d2dbe88652",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -226,8 +216,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "970921d2dbe88652",
+  "active": "acf91beea88aa8f9",
   "lastOpenFiles": [
+    "GIT PAT (PERSONAL ACCESS TOKENS).md",
     "DSA/Dynamic Programming/1d DP/Basics.md",
     "DSA/Dynamic Programming/1d DP/Untitled.md",
     "Untitled",
@@ -269,7 +260,6 @@
     "DSA/Graphs/graph optimization.md",
     "DSA/Graphs/djikstra.md",
     "Union Find.md",
-    "Biogrip/EEG Classification - Lit Review and general pipeline.md",
     "GUI/attachments",
     "GUI",
     "Sem 4/MicroBio/attachments",
