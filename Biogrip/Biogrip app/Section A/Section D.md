@@ -1,0 +1,2 @@
+I feel we might go towards something like in neon genesis evangelion anime and crazy stuff like swarm controlled robotic arm and our brain becomes the bottleneck and we contrl multiple arms or other robotic stuff like drones limbs tentacles maybe lol its like some top cyborg type stuff 🔥
+brain to brain sounds very cool but we are only making brain to computer interfaces i dont know how we will make computer to brain interfaces this sounds very cool though 

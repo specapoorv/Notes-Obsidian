@@ -1,0 +1,283 @@
+{
+  "main": {
+    "id": "502c917747f0e224",
+    "type": "split",
+    "children": [
+      {
+        "id": "410855a518a725aa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0f6851655dbdd9c0",
+            "type": "leaf",
+            "state": {
+              "type": "tldraw-view",
+              "state": {
+                "file": "DSA/Graphs/attachments/Tldraw 2026-06-13 2.14PM.md"
+              },
+              "icon": "lucide-file",
+              "title": "Tldraw 2026-06-13 2.14PM"
+            }
+          },
+          {
+            "id": "acf91beea88aa8f9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "DSA/Dynamic Programming/1d DP/Basics.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Basics"
+            }
+          },
+          {
+            "id": "970921d2dbe88652",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "02eb998c78c63c84",
+    "type": "split",
+    "children": [
+      {
+        "id": "d83207a58586c646",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d746a503bfd2afc1",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "927a5330cd2fded2",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          },
+          {
+            "id": "bb4cacfc05f0aed5",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "byModifiedTime",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "3eeabb7648913803",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Sem 3/cell bio Full Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "cell bio Full Notes"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f9f7bb168206676c",
+    "type": "split",
+    "children": [
+      {
+        "id": "c5282246ea2142b4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ee79ad34c36cdd3f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "DSA/Dynamic Programming/1d DP/Basics.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Basics"
+            }
+          },
+          {
+            "id": "374234e8115f2e20",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Robo Run/Robo Run.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Robo Run"
+            }
+          },
+          {
+            "id": "0f6b570e9c879565",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3162fa04b5f8e95e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Reinforcement Learning/TRPO.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of TRPO"
+            }
+          },
+          {
+            "id": "6c8ab676e0d97248",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Tasks.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Tasks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 280.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "canvas:Create new canvas": false,
+      "switcher:Open quick switcher": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "graph:Open graph view": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false,
+      "bases:Create new base": false,
+      "tldraw:Create new tldrawing": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "970921d2dbe88652",
+  "lastOpenFiles": [
+    "DSA/Dynamic Programming/1d DP/Basics.md",
+    "DSA/Dynamic Programming/1d DP/Untitled.md",
+    "Untitled",
+    "git-sync",
+    "DSA/Graphs/attachments/Tldraw 2026-06-13 2.14PM.md",
+    "DSA/Graphs/Untitled.md",
+    "DSA/Graphs/Traversal.md",
+    "DSA/Graphs/Overview.md",
+    "DSA/Graphs/Multi source BFS.md",
+    "DSA/Graphs/Kosaraju's Algorithm.md",
+    "DSA/Graphs/Bellman Ford and Floyd Warshall.md",
+    "DSA/Cpp basics while doing dsa.md",
+    "DSA/Graphs/attachments/Tldraw 2026-05-06 5.14PM.md",
+    "DSA/_TOC_.md",
+    "DSA/python basics while doing dsa.md",
+    "DSA/Dynamic Programming/1d DP/attachments/Pasted image 20260622122441.png",
+    "DSA/Dynamic Programming/1d DP/attachments/Pasted image 20260622114250.png",
+    "DSA/Dynamic Programming/1d DP/attachments/Pasted image 20260622113608.png",
+    "DSA/Dynamic Programming/1d DP/attachments/Pasted image 20260622113524.png",
+    "DSA/Dynamic Programming/1d DP/attachments/Pasted image 20260622113459.png",
+    "DSA/Dynamic Programming/1d DP/attachments/Pasted image 20260620163510.png",
+    "DSA/Dynamic Programming/1d DP/attachments",
+    "DSA/Dynamic Programming/Untitled.md",
+    "DSA/Dynamic Programming/1d DP",
+    "DSA/Dynamic Programming",
+    "DSA/Graphs/shortest path in graph (djikstra).md",
+    "DSA/Graphs/kruskal and prim.md",
+    "DSA/Graphs/attachments/Pasted image 20260618144604.png",
+    "DSA/Graphs/cycle detection.md",
+    "DSA/Graphs/neetcode.md",
+    "DSA/Graphs/union find.md",
+    "DSA/Graphs/topological sort.md",
+    "Djikstra's Algorithm.md",
+    "DSA/Graphs/attachments/Pasted image 20260618000322.png",
+    "DSA/Graphs/attachments/Pasted image 20260617235701.png",
+    "DSA/Graphs/attachments/Pasted image 20260617235633.png",
+    "distributed_cpu_inference_engine/ZMQ.md",
+    "distributed_cpu_inference_engine",
+    "DSA/Graphs/graph optimization.md",
+    "DSA/Graphs/djikstra.md",
+    "Union Find.md",
+    "Biogrip/EEG Classification - Lit Review and general pipeline.md",
+    "GUI/attachments",
+    "GUI",
+    "Sem 4/MicroBio/attachments",
+    "Sem 4/Mol bio/attachments",
+    "Untitled.canvas",
+    "Untitled 1.canvas",
+    "Untitled 2.canvas",
+    "Misc/Untitled 1.canvas",
+    "Misc/Untitled.canvas"
+  ]
+}

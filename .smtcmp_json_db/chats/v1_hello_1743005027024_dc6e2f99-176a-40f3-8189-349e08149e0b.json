@@ -1,0 +1,62 @@
+{
+  "id": "dc6e2f99-176a-40f3-8189-349e08149e0b",
+  "title": "hello",
+  "messages": [
+    {
+      "role": "user",
+      "content": {
+        "root": {
+          "children": [
+            {
+              "children": [
+                {
+                  "detail": 0,
+                  "format": 0,
+                  "mode": "normal",
+                  "style": "",
+                  "text": "hello",
+                  "type": "text",
+                  "version": 1
+                }
+              ],
+              "direction": "ltr",
+              "format": "",
+              "indent": 0,
+              "type": "paragraph",
+              "version": 1,
+              "textFormat": 0,
+              "textStyle": ""
+            }
+          ],
+          "direction": "ltr",
+          "format": "",
+          "indent": 0,
+          "type": "root",
+          "version": 1
+        }
+      },
+      "promptContent": [
+        {
+          "type": "text",
+          "text": "\n\nhello\n\n"
+        }
+      ],
+      "id": "36b75e3c-63c9-491a-8767-0dfd5b14aa9c",
+      "mentionables": [
+        {
+          "type": "current-file",
+          "file": null
+        }
+      ]
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "id": "5251c340-edfe-4ff3-8c3f-e400dcc54cb9",
+      "metadata": {}
+    }
+  ],
+  "createdAt": 1743005027024,
+  "updatedAt": 1743005027024,
+  "schemaVersion": 1
+}

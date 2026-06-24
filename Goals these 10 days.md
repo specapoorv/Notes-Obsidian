@@ -1,0 +1,4 @@
+- Prof Project work 
+- DSA little bit
+- research for future stuff and alignment
+-  

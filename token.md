@@ -1,0 +1,3 @@
+export INFLUXDB_TOKEN=XFkY-dpxTaYMXvIcHz3VtgaamCZ_77vNh3PV5XHxwNwE1-tyryfC7oL33cmdM2ESjmq2pFawD-nhmupkgB-taQ==
+
+3
